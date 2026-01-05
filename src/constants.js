@@ -24,7 +24,7 @@ import netlifyLogo from './assets/tech_logo/netlify.png';
 import vercelLogo from './assets/tech_logo/vercel.png';
 import postgreLogo from './assets/tech_logo/postgre.png';
 import djangoLogo from './assets/tech_logo/django.png';
-import fastapiLogo from './assets/tech_logo/fastapi.png';
+import fastapiLogo from './assets/tech_logo/FastAPI.png';
 
 // Experience Section Logo's
 
